@@ -8,7 +8,7 @@
     "generate": "nuxt generate"
   },
   "dependencies": {
-    "nuxt": "^4.5.2",
+    "nuxt": "^4.7.1",
     "nuxt-cookiehub": "file:.."
   }
 }
